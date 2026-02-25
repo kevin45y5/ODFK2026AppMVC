@@ -1,0 +1,23 @@
+﻿@{
+    ViewData["Title"] = "Calculadora Resta";
+}
+
+<link rel="stylesheet" href="/css/resta.css" />
+
+<div class="contenedor">
+    <h2>Calculadora de Resta</h2>
+
+    <form asp-action="Restar" method="post">
+        <input type="number" step="any" name="num1" placeholder="Primer número" required />
+        <input type="number" step="any" name="num2" placeholder="Segundo número" required />
+
+        <button type="submit">Restar</button>
+    </form>
+
+    @if (ViewBag.Resultado != null)
+    {
+        <div class="resultado">
+            Resultado: @ViewBag.Resultado
+        </div>
+    }
+</div>
